@@ -1,5 +1,14 @@
 # myst-cli
 
+## 1.7.2
+
+### Patch Changes
+
+- 2dfefe8: 🔐 Use `npm ci` instead of `npm install` for theme dependencies
+  - myst-parser@1.6.4
+  - myst-migrate@1.7.2
+  - myst-transforms@1.3.45
+
 ## 1.7.1
 
 ### Patch Changes
@@ -1525,7 +1534,6 @@
   This should ensure proper representation of the document as a notebook, and ensure that it can be treated the same as a noteobok that originated in an `ipynb` by web front ends.
 
   Addresses:
-
   - https://github.com/jupyter-book/mystmd/pull/748
   - https://github.com/jupyter-book/mystmd/issues/816
 
